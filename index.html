@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>EEXI ? Energy Efficiency for Existing Ships | Pro Briefing</title>
+    <meta name="description" content="Professional presentation on EEXI (Energy Efficiency Existing Ship Index): context, calculation, compliance, and implementation roadmap." />
+
+    <!-- Reveal.js CSS via CDN -->
+    <link rel="preconnect" href="https://unpkg.com" crossorigin>
+    <link rel="stylesheet" href="https://unpkg.com/reveal.js@5.0.5/dist/reveal.css" />
+    <link rel="stylesheet" href="https://unpkg.com/reveal.js@5.0.5/dist/theme/black.css" id="theme" />
+
+    <!-- Custom theme overrides -->
+    <link rel="stylesheet" href="/styles.css" />
+
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'%3E%3Ccircle cx='64' cy='64' r='64' fill='%230a84ff'/%3E%3Cpath d='M28 74c14 0 28-8 36-20 6-9 14-14 24-14 7 0 14 3 20 8-8 6-17 10-26 12 5 3 10 7 14 12-8 2-16 3-24 3-16 0-32-3-44-11z' fill='%23fff' opacity='.85'/%3E%3C/svg%3E" />
+  </head>
+  <body>
+    <div class="reveal">
+      <div class="slides">
+        <!-- Title -->
+        <section data-transition="fade">
+          <h1 class="accent">EEXI</h1>
+          <h2>Energy Efficiency for Existing Ships</h2>
+          <p class="subtitle">Professional Briefing for Shipowners, Technical Managers, and Chartering Teams</p>
+          <p class="meta">IMO MARPOL Annex VI ? Technical Compliance ? Implementation Playbook</p>
+        </section>
+
+        <!-- Agenda -->
+        <section>
+          <h2>Agenda</h2>
+          <ol>
+            <li>Regulatory context and scope</li>
+            <li>Key concepts: Attained vs Required EEXI</li>
+            <li>Calculation overview and inputs</li>
+            <li>Compliance options (EPL/ShaPoLi, ESDs, fuels)</li>
+            <li>Process, timeline, and deliverables</li>
+            <li>Risks, commercial impacts, and next steps</li>
+          </ol>
+        </section>
+
+        <!-- Regulatory context -->
+        <section>
+          <h2>Regulatory context</h2>
+          <ul>
+            <li><strong>IMO MARPOL Annex VI, Chapter 4</strong> ? Design/technical efficiency framework</li>
+            <li><strong>EEXI</strong> applies to <strong>existing ships ? 400 GT</strong> covered by IEEC</li>
+            <li>Adopted by MEPC; entry into force in 2022; <strong>applicable from first survey on/after 1 Jan 2023</strong></li>
+            <li>Complements <strong>EEDI</strong> (newbuilds) and <strong>CII</strong> (operational efficiency)</li>
+          </ul>
+          <aside class="notes">Flag/RO verifies EEXI at the first periodic survey and endorses IEEC accordingly.</aside>
+        </section>
+
+        <!-- Applicability -->
+        <section>
+          <h2>Applicability and ship types</h2>
+          <ul>
+            <li>Major types with reference lines: <em>bulk carrier, tanker, gas carrier, container ship, general cargo, LNG carrier, ro-ro cargo, ro-ro passenger</em></li>
+            <li>Applies regardless of build year (if not covered by EEDI Phase at delivery)</li>
+            <li>Special corrections may apply: ice-class, shaft generators, STS gear, etc.</li>
+          </ul>
+        </section>
+
+        <!-- Key concepts -->
+        <section>
+          <h2>Key concepts</h2>
+          <div class="two-col">
+            <div>
+              <h3>Attained EEXI</h3>
+              <p>Calculated technical efficiency (gCO?/t?nm) at a defined reference condition based on engine power, fuel factors, capacity, and Vref.</p>
+            </div>
+            <div>
+              <h3>Required EEXI</h3>
+              <p>Ship-type and size-dependent <strong>reference line ? reduction factor</strong> (e.g., 15?50%). Must be met or bettered.</p>
+            </div>
+          </div>
+          <p class="callout">Compliance when <strong>Attained EEXI ? Required EEXI</strong>.</p>
+        </section>
+
+        <!-- Calculation overview -->
+        <section>
+          <h2>Calculation overview</h2>
+          <p class="formula">Attained EEXI ? (Main + Aux CO? at reference power) / (Capacity ? Vref)</p>
+          <ul>
+            <li><strong>CO? factors (Cf)</strong> per fuel (e.g., HFO/MDO/LNG)</li>
+            <li><strong>Specific fuel consumption (SFC)</strong> for main and auxiliary engines</li>
+            <li><strong>Adjusted power</strong> at reference point (often 75% MCR; EPL may limit)</li>
+            <li><strong>Capacity</strong> (deadweight or gross tonnage per ship type)</li>
+            <li><strong>Vref</strong> (speed at reference condition; model/basin/test or formula)</li>
+            <li><strong>Correction factors</strong> (f<sub>j</sub>, f<sub>w</sub>, ice, PME, etc.) where applicable</li>
+          </ul>
+        </section>
+
+        <!-- Data inputs -->
+        <section>
+          <h2>Data required</h2>
+          <ul>
+            <li>Builder?s/sea trial reports: <strong>V?P</strong> curve, displacement, trim</li>
+            <li>Engine shop test data: <strong>SFC</strong> at load points, MCR, tuning</li>
+            <li>Capacity definition: DWT or GT as per ship type rules</li>
+            <li>Propulsive/ESD details: ducts, fins, PBCF, shaft gen, boilers</li>
+            <li>Certificates: IEEC, IAPP, class notations, ice class (if any)</li>
+          </ul>
+        </section>
+
+        <!-- Compliance pathways -->
+        <section>
+          <h2>Compliance pathways</h2>
+          <div class="grid-3">
+            <div class="card">
+              <h3>EPL / ShaPoLi</h3>
+              <p>Engine Power Limitation to cap PME at/below reference power. Requires <strong>override</strong> and <strong>event logging</strong>.</p>
+            </div>
+            <div class="card">
+              <h3>Energy-Saving Devices</h3>
+              <p>Ducts, PBCF, rudder bulbs, wake equalizing fins, hull/prop upgrades. Documented performance credits.</p>
+            </div>
+            <div class="card">
+              <h3>Fuel / Tuning</h3>
+              <p>Lower-carbon fuels (LNG, methanol), engine tuning/derating, aux optimization. Impacts Cf and SFC.</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- EPL / ShaPoLi details -->
+        <section>
+          <h2>EPL / ShaPoLi essentials</h2>
+          <ul>
+            <li><strong>Technical solution</strong>: governor limit (EPL) or shaft power control (ShaPoLi)</li>
+            <li><strong>Functional override</strong> for safety; use must be <strong>logged</strong></li>
+            <li><strong>Sealing/verification</strong> of limit settings; tamper evidence</li>
+            <li><strong>Technical File</strong> to document method, diagrams, and data</li>
+          </ul>
+        </section>
+
+        <!-- Process and timeline -->
+        <section>
+          <h2>Process and timeline</h2>
+          <ol>
+            <li><strong>Gap analysis</strong>: Attained vs Required EEXI</li>
+            <li><strong>Option selection</strong>: EPL vs ESD vs hybrid measures</li>
+            <li><strong>Engineering</strong>: power curve, Vref substantiation, drawings</li>
+            <li><strong>Verification</strong> with Class/RO; <strong>onboard survey</strong> as needed</li>
+            <li><strong>Certification</strong>: IEEC endorsement with EEXI entry</li>
+          </ol>
+        </section>
+
+        <!-- Deliverables -->
+        <section>
+          <h2>Deliverables</h2>
+          <ul>
+            <li><strong>EEXI Technical File</strong> (ship-specific, per IMO guidelines)</li>
+            <li><strong>EPL/ShaPoLi documentation</strong> (design, override, logging)</li>
+            <li><strong>Verification records</strong> (calculations, evidence, tests)</li>
+            <li><strong>Updated IEEC</strong> with EEXI compliance statement</li>
+          </ul>
+        </section>
+
+        <!-- Commercial impacts -->
+        <section>
+          <h2>Commercial impacts</h2>
+          <ul>
+            <li><strong>Speed-power envelope</strong> may shift with EPL</li>
+            <li><strong>Charterparty</strong> performance warranties may need review</li>
+            <li><strong>Voyage economics</strong>: TCE vs fuel vs schedule</li>
+            <li><strong>CII interaction</strong>: EEXI fixes design; operations still drive CII</li>
+          </ul>
+        </section>
+
+        <!-- Example case -->
+        <section>
+          <h2>Illustrative example</h2>
+          <p>Panamax bulk carrier (75,000 DWT): Required EEXI reduction 20%.</p>
+          <ul>
+            <li>Baseline Attained EEXI: 14.5 gCO?/t?nm</li>
+            <li>Required EEXI: 11.6 gCO?/t?nm</li>
+            <li><strong>Measure</strong>: EPL to 68% MCR + PBCF ? Attained ? 11.3</li>
+            <li><strong>Status</strong>: Compliant with margin ? 2.6%</li>
+          </ul>
+          <aside class="notes">Values illustrative; use ship-specific data for certification.</aside>
+        </section>
+
+        <!-- Risks & pitfalls -->
+        <section>
+          <h2>Risks and pitfalls</h2>
+          <ul>
+            <li>Insufficient evidence for Vref or ESD credit</li>
+            <li>Override logging not robust for ShaPoLi</li>
+            <li>Impacts on maneuvering or redundancy if poorly engineered</li>
+            <li>Inconsistent data (SFC, fuel type, capacity basis)</li>
+          </ul>
+        </section>
+
+        <!-- Next steps -->
+        <section>
+          <h2>Recommended next steps</h2>
+          <ol>
+            <li>Compile data pack (shop tests, trials, capacity, ESD specs)</li>
+            <li>Run EEXI calculation and sensitivity checks</li>
+            <li>Select measures; prepare Technical File draft</li>
+            <li>Engage Class/RO for review; plan yard/installation</li>
+            <li>Onboard verification and IEEC endorsement</li>
+          </ol>
+        </section>
+
+        <!-- Appendix -->
+        <section>
+          <h2>Appendix: references</h2>
+          <ul>
+            <li>IMO MARPOL Annex VI, Chapter 4</li>
+            <li>MEPC.335(76) and related guidelines</li>
+            <li>Class society EEXI guidance (ABS, DNV, LR, etc.)</li>
+          </ul>
+          <p class="foot">This deck provides general guidance and does not replace official rules or class instructions.</p>
+        </section>
+      </div>
+    </div>
+
+    <!-- Reveal.js core and plugins via CDN -->
+    <script src="https://unpkg.com/reveal.js@5.0.5/dist/reveal.js"></script>
+    <script>
+      const deck = new Reveal({
+        hash: true,
+        transition: 'slide',
+        controls: true,
+        progress: true,
+        slideNumber: true,
+        center: true
+      });
+      deck.initialize();
+    </script>
+  </body>
+</html>
